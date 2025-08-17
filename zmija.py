@@ -1,5 +1,2 @@
 #!/usr/bin/env python
-
-print("Hello Userd")
-
-
+print("Hello $User")
